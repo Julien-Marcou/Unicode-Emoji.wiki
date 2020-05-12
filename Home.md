@@ -198,7 +198,7 @@ const victoryHandWithDarkSkinToneEmoji =
 console.log(victoryHandWithDarkSkinToneEmoji); // ✌🏿
 ```
 
-Know you can combine both, skin tone variations and ligature code points to create even more complex emojis :
+Now you can combine both, skin tone variations and ligature code points to create even more complex emojis :
 
 ```javascript
 const personFacepalmingEmoji = '\u{1F926}'; // Note this is a genderless emoji
