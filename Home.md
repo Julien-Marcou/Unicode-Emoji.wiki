@@ -29,7 +29,7 @@ And **emojis metadata** :
  - components used by a variation (skin tone & hair style)
  
 Are all retrieved based on the fully-qualified emojis and components from the `emoji-test.txt` file, which is available on Unicode's website (https://unicode.org/Public/emoji/).  
-The version `13.0` has been used, and because the file's structure has been subject to changes, previous versions are not able to produce the complete data set.
+The version `13.1` has been used, and because the file's structure has been subject to changes, previous versions are not able to produce the complete data set.
 
 **Components & emojis translations** :
 
@@ -37,7 +37,7 @@ The version `13.0` has been used, and because the file's structure has been subj
 - keywords
 
 Are retrieved from the `common/annotations/en.xml` and `common/annotationsDerived/en.xml` files, which are available on Unicode's CLDR (Common Locale Data Repository) (https://github.com/unicode-org/cldr).  
-The `release-37` tag has been used to ensure that the file structure doesn't change over time.
+The `release-38` tag has been used to ensure that the file structure doesn't change over time.
 
 
 ## Data consolidation
@@ -55,7 +55,7 @@ If you don't like it, you can make your own grouping logic using the original `g
 Only the `en` (American English) locale is actually provided, as translations are quite heavy (~500kB per locale).
 
 Until a way is found, so that people can load only the required locales to reduce the size of their projects, I recommend generating translations yourself using this repository :  
-You just need to change the `unicodeCldrLocale` variable inside the `unicode-emoji.js` file to whatever locale is available on Unicode's CLDR and then run the `node unicode-emoji.js` command.
+You just need to change the `unicodeCldrLocale` variable inside the `generate-unicode-emoji.cjs` file to whatever locale is available on Unicode's CLDR and then run the `node generate-unicode-emoji.cjs` command.
 
 ## Fitzpatrick scale
 
