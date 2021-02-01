@@ -37,7 +37,7 @@ The version `13.1` has been used, and because the file's structure has been subj
 - keywords
 
 Are retrieved from the `common/annotations/en.xml` and `common/annotationsDerived/en.xml` files, which are available on Unicode's CLDR (Common Locale Data Repository) (https://github.com/unicode-org/cldr).  
-The `release-38` tag has been used to ensure that the file structure doesn't change over time.
+The `release-38-1` tag has been used to ensure that the file structure doesn't change over time.
 
 
 ## Data consolidation
