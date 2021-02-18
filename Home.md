@@ -29,11 +29,11 @@ And **emojis metadata** :
  - components used by a variation (skin tone & hair style)
  
 Are all retrieved based on the fully-qualified emojis and components from the `emoji-test.txt` file, which is available on Unicode's website (https://unicode.org/Public/emoji/).  
-The version `13.1` has been used, and because the file's structure has been subject to changes, previous versions are not able to produce the complete data set.
+The version `13.1` has been used, and because the file's structure has been subject to changes, versions prior to the `12.1` are not able to produce the complete data set.
 
 **Components & emojis translations** :
 
-- text to speech (description)
+- text-to-speech (description)
 - keywords
 
 Are retrieved from the `common/annotations/en.xml` and `common/annotationsDerived/en.xml` files, which are available on Unicode's CLDR (Common Locale Data Repository) (https://github.com/unicode-org/cldr).  
