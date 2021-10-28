@@ -122,7 +122,7 @@ console.log(pirateFlagCodePoints); // ['1F3F4', '200D', '2620', 'FE0F']
 
 You can convert country ISO 3166-1 codes to flag emojis using `Code points conversion`.
 
-It's super easy, fortunatly, the guys at Unicode created the flag emojis by just adding an offset (`127397`) to the ISO 3166-1 (alpha-2) country codes.
+It's super easy, fortunately, the guys at Unicode created the flag emojis by just adding an offset (`127397`) to the ISO 3166-1 (alpha-2) country codes.
 
 So, if you have a country code like `US` (United States of America), you just have to convert each char to its code point equivalent, then add the offset, and finally convert it back to char.
 
