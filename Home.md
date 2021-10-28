@@ -29,7 +29,7 @@ And **emojis metadata** :
  - components used by a variation (skin tone & hair style)
  
 Are all retrieved based on the fully-qualified emojis and components from the `emoji-test.txt` file, which is available on Unicode's website (https://unicode.org/Public/emoji/).  
-The version `13.1` has been used, and because the file's structure has been subject to changes, versions prior to the `12.1` are not able to produce the complete data set.
+The version `14.0` has been used, and because the file's structure has been subject to changes, versions prior to the `12.1` are not able to produce the complete data set.
 
 **Components & emojis translations** :
 
@@ -37,14 +37,12 @@ The version `13.1` has been used, and because the file's structure has been subj
 - keywords
 
 Are retrieved from the `common/annotations/en.xml` and `common/annotationsDerived/en.xml` files, which are available on Unicode's CLDR (Common Locale Data Repository) (https://github.com/unicode-org/cldr).  
-The `release-38-1` tag has been used to ensure that the file structure doesn't change over time.
+The `release-40` tag has been used to ensure that the file structure doesn't change over time.
 
 
 ## Data consolidation
 
 Some consolidation of the data has been made to make them more useful.
-
-The `🤝 handskake` emoji's skin-tone variations (🤝🏻🤝🏼🤝🏽🤝🏾🤝🏿) are missing from Unicode's website and CLDR, and have been manually added to the results.
 
 An additional metadata named `category` has been added to each emojis to more conventionally reflect emojis grouping on mobile devices, making groups of emojis more balanced. Though it differs a little from Android, it's quite similar to how emojis are grouped on it.
 If you don't like it, you can make your own grouping logic using the original `group` and `subgroup` metadata.
