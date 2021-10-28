@@ -7,7 +7,7 @@
  - [Translations](#translations)
  - [Fitzpatrick scale](#fitzpatrick-scale)
  - [Code points conversion](#code-points-conversion)
- - [Flag emojis conversion](#code-points-composition)
+ - [Flag emojis conversion](#flag-emojis-conversion)
  - [Code points composition](#code-points-composition)
 
 
