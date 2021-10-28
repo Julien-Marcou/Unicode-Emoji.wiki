@@ -126,7 +126,7 @@ It's super easy, fortunatly, the guys at Unicode created the flag emojis by just
 
 So, if you have a country code like `US` (United States of America), you just have to convert each char to its code point equivalent, then add the offset, and finally convert it back to char.
 
-Here's how to convert a country code its flag emoji equivalent :
+Here's how to convert a country code to its flag emoji equivalent :
 
 ```javascript
 const flagEmojiOffset = 127397;
@@ -137,7 +137,7 @@ const franceFlagEmoji = String.fromCodePoint(
 console.log(franceFlagEmoji); // '🇫🇷'
 ```
 
-And here's how to convert a flag emoji back its country code equivalent :
+And here's how to convert a flag emoji back to its country code equivalent :
 
 ```javascript
 const flagEmojiOffset = 127397;
