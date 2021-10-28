@@ -197,7 +197,7 @@ const womanAndManKissingEmoji =
 console.log(womanAndManKissingEmoji); // 👩‍❤️‍💋‍👨
 ```
 
-Skin tone components must not use the ligature code point, and be placed directly after **base emojis** that support skin tone variations, howerver, if the **base emojis** ends up with the `FE0F` code point (which serves as a presentation selector), you'll need to remove it first :
+Skin tone components must not use the ligature code point, and be placed directly after **base emojis** that support skin tone variations, however, if the **base emojis** ends up with the `FE0F` code point (which serves as a presentation selector), you'll need to remove it first :
 
 ```javascript
 // Emoji without presentation selector
