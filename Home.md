@@ -53,7 +53,7 @@ If you don't like it, you can make your own grouping logic using the original `g
 Only the `en` (American English) locale is actually provided, as translations are quite heavy (~500kB per locale).
 
 Until a way is found, so that people can load only the required locales to reduce the size of their projects, I recommend generating translations yourself using this repository :  
-You just need to change the `unicodeCldrLocale` variable inside the `generate-unicode-emoji.cjs` file to whatever locale is available on Unicode's CLDR and then run the `node generate-unicode-emoji.cjs` command.
+You just need to change the `unicodeCldrLocale` variable inside the `generate-unicode-emoji.cjs` file to whatever locale is available on Unicode's CLDR and then run the `npm run build` command (or `node generate-unicode-emoji.cjs` command).
 
 ## Fitzpatrick scale
 
